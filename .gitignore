@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# School images (uploaded files - keep directory but not contents)
+/public/schoolImages/*
+!/public/schoolImages/.gitkeep
+
+# Data storage (JSON files for development)
+/data/schools.json
